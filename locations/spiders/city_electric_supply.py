@@ -13,7 +13,6 @@ class CityElectricSupplySpider(Spider):
     name = "city_electric_supply"
     item_attributes = {"brand": "City Electric Supply", "brand_wikidata": "Q121357206"}
     start_urls = ["https://www.cityelectricsupply.com/branchlocator", "https://www.cityelectricsupply.ca/branchlocator"]
-    requires_proxy = True
 
     def parse(self, response: Response, **kwargs: Any) -> Any:
         if data := re.search(r"var jsonAllBranches = (\[.+\]);", response.text):
