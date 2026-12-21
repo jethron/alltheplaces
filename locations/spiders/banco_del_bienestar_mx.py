@@ -18,7 +18,6 @@ class BancoDelBienestarMXSpider(Spider):
     }
     start_urls = ["https://directoriodesucursales.bancodelbienestar.gob.mx"]
     token = ""
-    requires_proxy = True
     # The search form's anti-forgery token is only accepted with its cookie, from the same IP address.
     custom_settings = {
         "ZYTE_API_EXPERIMENTAL_COOKIES_ENABLED": True,
