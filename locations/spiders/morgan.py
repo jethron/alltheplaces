@@ -13,7 +13,6 @@ class MorganSpider(BeaumanoirSpider):
         "https://www.morgandetoi.fr/on/demandware.store/Sites-M2T_FR_SFRA-Site/fr_FR/Stores-FindStores?lat=46.6&long=2.4&radius=20000&showMap=false"
     ]
     # Cloudflare challenges plain requests.
-    requires_proxy = "FR"
 
     def include_store(self, store: dict) -> bool:
         custom = store["custom"]
